@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daffa Putradika Pratama | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.0.6/tsparticles.slim.bundle.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="tsparticles"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Portofolio</div>
+                <ul class="nav-links">
+                    <li><a href="#about">Tentang Saya</a></li>
+                    <li><a href="#skills">Keahlian</a></li>
+                    <li><a href="#projects">Proyek</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+                <div class="hamburger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Daffa Putradika Pratama</h1>
+                    <p class="subtitle">
+                        Saya seorang <span class="typing-effect"></span>
+                    </p>
+                    <a href="#projects" class="btn">Lihat Proyek Saya</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="hidden">
+            <div class="container">
+                <h2>Tentang Saya</h2>
+                <div class="about-content">
+                    <div class="about-image hidden">
+                        <img src="images/profile.jpg" alt="Foto Daffa Putradika Pratama">
+                    </div>
+                    <div class="about-text hidden">
+                        <h3>Halo! Saya Daffa.</h3>
+                        <p>
+                            Saya adalah seorang mahasiswa Teknologi Informasi di Universitas Muhammadiyah Yogyakarta, dengan IPK saat ini 3.45. Ketertarikan saya di dunia IT mendorong saya untuk fokus pada bidang pengembangan aplikasi, baik untuk platform web maupun mobile.
+                        </p>
+                        <p>
+                            Saya mencari kesempatan magang untuk dapat menyalurkan ilmu yang telah saya pelajari, sekaligus belajar secara langsung mengenai standar dan alur kerja di industri IT profesional. Saya siap berkontribusi sambil terus mengasah kemampuan teknis saya dalam
+                            lingkungan kerja yang nyata.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="hidden">
+            <div class="container">
+                <h2>Keahlian Utama</h2>
+                <div class="skills-grid">
+                    <div class="skill-item"><i class="fab fa-laravel"></i> Laravel</div>
+                    <div class="skill-item"><i class="fab fa-php"></i> PHP</div>
+                    <div class="skill-item"><i class="fas fa-database"></i> MySQL</div>
+                    <div class="skill-item"><i class="fas fa-mobile-alt"></i> Flutter</div>
+                    <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="hidden">
+            <div class="container">
+                <h2>Proyek Unggulan</h2>
+                <div class="project-grid">
+                    <div class="project-card hidden" data-project="mangmindo">
+                        <img src="images/project-mangmindo.png" alt="Proyek MangMindo" class="project-image">
+                        <div class="card-content">
+                            <h3>Aplikasi Pemesanan Warmindo (MangMindo)</h3>
+                            <p>Aplikasi mobile Full-Stack untuk pemesanan Warmindo online. (Klik untuk detail)</p>
+                            <div class="tags">
+                                <span>Flutter</span><span>Dart</span><span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card hidden" data-project="mangoos">
+                        <img src="images/project-mangoos.png" alt="Proyek Mangoos" class="project-image">
+                        <div class="card-content">
+                            <h3>Web Manajemen Kue (Mangoos)</h3>
+                            <p>Aplikasi web untuk mengelola pemesanan kue menggunakan Laravel. (Klik untuk detail)</p>
+                            <div class="tags">
+                                <span>Laravel</span><span>PHP</span><span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="hidden">
+            <div class="container">
+                <h2>Kontak</h2>
+                <p>Anda dapat menghubungi saya melalui email dan sosial media di bawah ini.</p>
+                <div class="contact-grid">
+                    <a href="mailto:putradika3604@gmail.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>putradika3604@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="https://github.com/DaffaPutra7" target="_blank" class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <div class="contact-text">
+                            <h4>GitHub</h4>
+                            <p>DaffaPutra7</p>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/daffaptr_36/" target="_blank" class="contact-card">
+                        <i class="fab fa-instagram"></i>
+                        <div class="contact-text">
+                            <h4>Instagram</h4>
+                            <p>@daffaptr_36</p>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/6281250369879" target="_blank" class="contact-card">
+                        <i class="fab fa-whatsapp"></i>
+                        <div class="contact-text">
+                            <h4>WhatsApp</h4>
+                            <p>+62 812 5036 9879</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Daffa Putradika Pratama. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <div class="modal-body">
+                <div class="modal-gallery">
+                    <img id="modalMainImage" src="" alt="Gambar utama proyek">
+                    <div id="modalThumbnails" class="modal-thumbnails"></div>
+                </div>
+                <div class="modal-details">
+                    <h3>Deskripsi Proyek</h3>
+                    <p id="modalDescription"></p>
+                    <h3>Teknologi yang Digunakan</h3>
+                    <div id="modalTags" class="tags"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
